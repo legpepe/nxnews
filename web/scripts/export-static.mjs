@@ -43,7 +43,8 @@ for (const a of db.articles || []) {
 
   const buf = fs.readFileSync(blobPath);
   fs.writeFileSync(path.join(outFeedDir, `${id}.msgpack`), buf);
-  lines.push(`${id}\t${buf.length}\t${sha256(buf)}`);
+  const channel = a.channelId ? `\t${a.channelId}` : "";
+  lines.push(`${id}\t${buf.length}\t${sha256(buf)}${channel}`);
   exported++;
 }
 

@@ -1,23 +1,84 @@
 {
-  "nextId": 6,
+  "nextId": 11,
   "articles": [
     {
-      "id": 5,
-      "title": "NXNews",
-      "body": "Привет! Это тестовая лента NXNews, опубликованная через GitHub Pages. Если ты видишь этот текст в приложении «Новости» — всё работает правильно.",
+      "id": 6,
+      "title": "photorezistor",
+      "body": "Это тестовый пост канала «photorezistor». Каналы создаются и редактируются в админке NXNews; каждый канал — отдельный топик в штатном приложении «Новости».",
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
         "ru-RU"
       ],
-      "topicId": "nx_news",
-      "topicName": "NX News",
+      "channelId": "photorezistor",
+      "topicId": "photorezistor",
+      "topicName": "photorezistor",
       "publisher": "NXNews",
-      "description": "Тест NXNews",
-      "publishedAt": 1797271086,
-      "expireAt": 1828807086,
-      "size": 12915,
-      "sha256": "4a8edbfc3e927247f9c03fcac6ba1a123c4f9b706c128f5f683929686757b2a5",
+      "description": "Новости photorezistor",
+      "publishedAt": 1797271522,
+      "expireAt": 1828807522,
+      "size": 12650,
+      "sha256": "b0bef5d7eec0d91789f078e77d9d8778cd9725f3180c9e5b86d0e4bd0b0ddc28",
+      "status": "published"
+    },
+    {
+      "id": 7,
+      "title": "NXNews",
+      "body": "Это тестовый пост канала «NXNews». Каналы создаются и редактируются в админке NXNews; каждый канал — отдельный топик в штатном приложении «Новости».",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "nxnews",
+      "topicId": "nxnews",
+      "topicName": "NXNews",
+      "publisher": "NXNews",
+      "description": "Новости NXNews",
+      "publishedAt": 1797271522,
+      "expireAt": 1828807522,
+      "size": 12615,
+      "sha256": "c169b1b85f76f1d0d85c7ff77148b3ee8c0672da5e51aa3a503fc58d5852e59f",
+      "status": "published"
+    },
+    {
+      "id": 8,
+      "title": "Homebrew порты",
+      "body": "Это тестовый пост канала «Homebrew порты». Каналы создаются и редактируются в админке NXNews; каждый канал — отдельный топик в штатном приложении «Новости».",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "publishedAt": 1797271522,
+      "expireAt": 1828807522,
+      "size": 12686,
+      "sha256": "1becb1b5970895473e0dc2a90aff97ce98adbc731aaea9b6f5eaf57586d49169",
+      "status": "published"
+    },
+    {
+      "id": 9,
+      "title": "Новые игры",
+      "body": "Это тестовый пост канала «Новые игры». Каналы создаются и редактируются в админке NXNews; каждый канал — отдельный топик в штатном приложении «Новости».",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "new_games",
+      "topicId": "new_games",
+      "topicName": "Новые игры",
+      "publisher": "NXNews",
+      "description": "Анонсы и релизы новых игр",
+      "publishedAt": 1797271522,
+      "expireAt": 1828807522,
+      "size": 12683,
+      "sha256": "8260a12ee40043fea7728da3bf193bdabc7ce18e3d02daee270f5cf26e463a02",
       "status": "published"
     }
   ]
