@@ -1,5 +1,5 @@
 {
-  "nextId": 15,
+  "nextId": 16,
   "articles": [
     {
       "id": 11,
@@ -79,6 +79,26 @@
       "expireAt": 1797879786,
       "size": 13014,
       "sha256": "5db22f6b801ad14198111803af4f43a119e4aae34902ad99fb809a7017996a86",
+      "status": "published"
+    },
+    {
+      "id": 15,
+      "title": "e1 e1e",
+      "body": "e1 1",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "publishedAt": 1797275088,
+      "expireAt": 1797879888,
+      "size": 12400,
+      "sha256": "ee159aa2f717503b467f1824d7d581bed66e8292c539453cac9798d2e4ff60b2",
       "status": "published"
     }
   ]
