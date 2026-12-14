@@ -1,5 +1,5 @@
 {
-  "nextId": 13,
+  "nextId": 14,
   "articles": [
     {
       "id": 11,
@@ -39,6 +39,26 @@
       "expireAt": 1797877441,
       "size": 14586,
       "sha256": "6ca788ae431afd2b276c4b677deb1288427857b765737940128fcd2910ce3c83",
+      "status": "published"
+    },
+    {
+      "id": 13,
+      "title": "привет",
+      "body": "22",
+      "footer": "photorezistor",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "photorezistor",
+      "topicId": "photorezistor",
+      "topicName": "photorezistor",
+      "publisher": "photorezistor",
+      "description": "Photorezistor - канал разработчика NXnews",
+      "publishedAt": 1797273230,
+      "expireAt": 1797878030,
+      "size": 13027,
+      "sha256": "11a047bc8a25bf18f13954abe733f24b766a312b0bc862f097cfaa2214d4eff7",
       "status": "published"
     }
   ]
