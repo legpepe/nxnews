@@ -1,10 +1,10 @@
 {
-  "nextId": 5,
+  "nextId": 6,
   "articles": [
     {
-      "id": 4,
+      "id": 5,
       "title": "NXNews",
-      "body": "??????! ??? ???????? ????? NXNews, ?????????????? ????? GitHub Pages. ???? ?? ??? ?????? ? ?????????? ??????? - ??? ????????.",
+      "body": "Привет! Это тестовая лента NXNews, опубликованная через GitHub Pages. Если ты видишь этот текст в приложении «Новости» — всё работает правильно.",
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
@@ -13,11 +13,11 @@
       "topicId": "nx_news",
       "topicName": "NX News",
       "publisher": "NXNews",
-      "description": "NXNews test",
-      "publishedAt": 1797270403,
-      "expireAt": 1828806403,
-      "size": 12788,
-      "sha256": "27622e3c81c04c6e455a609cc23f5171e48e45407ac0520a7ef83dd9ab8482d3",
+      "description": "Тест NXNews",
+      "publishedAt": 1797271086,
+      "expireAt": 1828807086,
+      "size": 12915,
+      "sha256": "4a8edbfc3e927247f9c03fcac6ba1a123c4f9b706c128f5f683929686757b2a5",
       "status": "published"
     }
   ]
