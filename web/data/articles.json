@@ -1,5 +1,5 @@
 {
-  "nextId": 19,
+  "nextId": 21,
   "articles": [
     {
       "id": 17,
@@ -39,6 +39,46 @@
       "expireAt": 1797937164,
       "size": 190442,
       "sha256": "805cd5ae8110fed34d419f314ae47b17aeb7914bc5d4c5f660a68a592fc23c4a",
+      "status": "published"
+    },
+    {
+      "id": 19,
+      "title": "Mario Kart World - порт на switch",
+      "body": "СРОЧНЫЕ НОВОСТИ ДЛЯ ВЛАДЕЛЬЦЕВ ПРОШИТОЙ NINTENDO SWITCH!\nНевероятный релиз от энтузиастов! Энтузиастам и моддерам удалось совершить невозможное — портировать эксклюзив Mario Kart World\nТеперь окунуться в безумные заезды с открытым миром и обновлённым составом гонщиков можно прямо на вашей консоли  без покупки нового поколения.",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "publishedAt": 1797352514,
+      "expireAt": 1797957314,
+      "size": 197478,
+      "sha256": "e4ee30224e37ce239ca57da51a3efbac0c835c8a53490922eeb156823757a571",
+      "status": "published"
+    },
+    {
+      "id": 20,
+      "title": "LEGO Star Wars III",
+      "body": "LEGO Star Wars III: The Clone Wars портировали на прошитый Nintendo Switch!\nЭнтузиасты выкатили полноценный хоумбрю-порт одной из лучших частей LEGO-серии. Никаких тормозящих эмуляторов — игра запускается нативно в формате NSP.\nОтличный повод вернуться в далёкую-далёкую галактику в портативе.",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "publishedAt": 1797352608,
+      "expireAt": 1797957408,
+      "size": 117950,
+      "sha256": "47c5f043587320ef59cb4c6dacacc37418fc44a92ec686eb6acced1b202c53c3",
       "status": "published"
     }
   ]
