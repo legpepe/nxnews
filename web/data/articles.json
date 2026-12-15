@@ -1,5 +1,5 @@
 {
-  "nextId": 18,
+  "nextId": 19,
   "articles": [
     {
       "id": 17,
@@ -19,6 +19,26 @@
       "expireAt": 1797936921,
       "size": 55932,
       "sha256": "6904122b9114e0f3b797b5d050ad244bea1643c863e73b0336a4805140f175f4",
+      "status": "published"
+    },
+    {
+      "id": 18,
+      "title": "Donkey Kong Bananza",
+      "body": "Donkey Kong Bananza - порт с Switch 2 вышел на прошитый Switch!\n\nРазгон минимальный.",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "publishedAt": 1797332364,
+      "expireAt": 1797937164,
+      "size": 190442,
+      "sha256": "805cd5ae8110fed34d419f314ae47b17aeb7914bc5d4c5f660a68a592fc23c4a",
       "status": "published"
     }
   ]
