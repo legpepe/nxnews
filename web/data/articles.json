@@ -1,10 +1,10 @@
 {
-  "nextId": 16,
+  "nextId": 18,
   "articles": [
     {
-      "id": 11,
-      "title": "проверка",
-      "body": "1",
+      "id": 17,
+      "title": "OpenPak",
+      "body": "Вышла достойная замена Nextendo Network.\n\nOpenPak - новый Альтернативный онлайн для прошитого Switch.\n\nКак заверяет автор, поддерживаются любые прошивки от 22.0.0 до 23.6.0\n\nОзнакомиться можно на сайте https://openpak.org",
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
@@ -15,90 +15,10 @@
       "topicName": "NXNews",
       "publisher": "NXNews",
       "description": "Альтернативные Новости NXNews",
-      "publishedAt": 1797272575,
-      "expireAt": 1797877375,
-      "size": 14594,
-      "sha256": "10f6fb153cade4b3901972c8f9e34ceb735baf4905be634e9830cd9820820fde",
-      "status": "published"
-    },
-    {
-      "id": 12,
-      "title": "1111",
-      "body": "11111",
-      "footer": "NXNews",
-      "language": "ru-RU",
-      "supportedLanguages": [
-        "ru-RU"
-      ],
-      "channelId": "nxnews",
-      "topicId": "nxnews",
-      "topicName": "NXNews",
-      "publisher": "NXNews",
-      "description": "Альтернативные Новости NXNews",
-      "publishedAt": 1797272641,
-      "expireAt": 1797877441,
-      "size": 14586,
-      "sha256": "6ca788ae431afd2b276c4b677deb1288427857b765737940128fcd2910ce3c83",
-      "status": "published"
-    },
-    {
-      "id": 13,
-      "title": "привет",
-      "body": "22",
-      "footer": "photorezistor",
-      "language": "ru-RU",
-      "supportedLanguages": [
-        "ru-RU"
-      ],
-      "channelId": "photorezistor",
-      "topicId": "photorezistor",
-      "topicName": "photorezistor",
-      "publisher": "photorezistor",
-      "description": "Photorezistor - канал разработчика NXnews",
-      "publishedAt": 1797273230,
-      "expireAt": 1797878030,
-      "size": 13027,
-      "sha256": "11a047bc8a25bf18f13954abe733f24b766a312b0bc862f097cfaa2214d4eff7",
-      "status": "published"
-    },
-    {
-      "id": 14,
-      "title": "111",
-      "body": "1111 e1e1 1e",
-      "footer": "NXNews",
-      "language": "ru-RU",
-      "supportedLanguages": [
-        "ru-RU"
-      ],
-      "channelId": "photorezistor",
-      "topicId": "photorezistor",
-      "topicName": "photorezistor",
-      "publisher": "NXNews",
-      "description": "Photorezistor - канал разработчика NXnews",
-      "publishedAt": 1797274986,
-      "expireAt": 1797879786,
-      "size": 13014,
-      "sha256": "5db22f6b801ad14198111803af4f43a119e4aae34902ad99fb809a7017996a86",
-      "status": "published"
-    },
-    {
-      "id": 15,
-      "title": "e1 e1e",
-      "body": "e1 1",
-      "footer": "NXNews",
-      "language": "ru-RU",
-      "supportedLanguages": [
-        "ru-RU"
-      ],
-      "channelId": "homebrew_ports",
-      "topicId": "homebrew_ports",
-      "topicName": "Homebrew порты",
-      "publisher": "NXNews",
-      "description": "Порты домашних проектов",
-      "publishedAt": 1797275088,
-      "expireAt": 1797879888,
-      "size": 12400,
-      "sha256": "ee159aa2f717503b467f1824d7d581bed66e8292c539453cac9798d2e4ff60b2",
+      "publishedAt": 1797332121,
+      "expireAt": 1797936921,
+      "size": 55932,
+      "sha256": "6904122b9114e0f3b797b5d050ad244bea1643c863e73b0336a4805140f175f4",
       "status": "published"
     }
   ]
