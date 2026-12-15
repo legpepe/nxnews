@@ -1,5 +1,5 @@
 {
-  "nextId": 22,
+  "nextId": 26,
   "articles": [
     {
       "id": 17,
@@ -99,6 +99,54 @@
       "expireAt": 1797958948,
       "size": 203084,
       "sha256": "6f68004f2a8ce1e3bdd05e7f892352e2b8d53acc68e25a633e9bf3de0f3fe2f1",
+      "status": "published"
+    },
+    {
+      "id": 24,
+      "title": "Тест кнопки «Читать на сайте»",
+      "body": "Это тестовый пост NXNews: проверяем, открывается ли кнопка «Ещё» и страница на GitHub Pages из штатного приложения «Новости».\n\nЕсли всё работает — внизу статьи будет кнопка, по нажатию откроется эта страница.",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "nxnews",
+      "topicId": "nxnews",
+      "topicName": "NXNews",
+      "publisher": "NXNews",
+      "description": "Альтернативные Новости NXNews",
+      "more": {
+        "type": "browser",
+        "url": "https://legpepe.github.io/nxnews/news/24.html"
+      },
+      "publishedAt": 1797355082,
+      "expireAt": 1797959882,
+      "size": 15068,
+      "sha256": "a9a2dbd15ccf92e38a4e8c43af09d535015fe05fcad0bdfa9c85f6f07920a83f",
+      "status": "published"
+    },
+    {
+      "id": 25,
+      "title": "Mewgenics (порт Switch 2)",
+      "body": "Mewgenics - эксклюзив Switch 2 портирован на Nintendo Switch.\n\nРазгон минимальный.\n\nОзнакомиться с игрой можно по кнопке Еще (внизу статьи)",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "more": {
+        "type": "browser",
+        "url": "https://ru.wikipedia.org/wiki/Mewgenics"
+      },
+      "publishedAt": 1797355418,
+      "expireAt": 1797960218,
+      "size": 87250,
+      "sha256": "f16c1e65add4d834b7b6d914304f138290556545200384dd1c4ddc1276d39449",
       "status": "published"
     }
   ]
