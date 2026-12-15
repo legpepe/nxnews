@@ -64,6 +64,15 @@ export default function Home() {
   const [chEditId, setChEditId] = useState(null);
   const [chMsg, setChMsg] = useState("");
 
+  const [gh, setGh] = useState({
+    token: "",
+    owner: "legpepe",
+    repo: "nxnews",
+    branch: "main",
+  });
+  const [ghMsg, setGhMsg] = useState("");
+  const [autoPush, setAutoPush] = useState(false);
+
   const [form, setForm] = useState({
     title: "",
     body: "",
@@ -71,6 +80,10 @@ export default function Home() {
     publisher: "NXNews",
     language: "ru-RU",
     lifetimeDays: 7,
+    linkType: "none",
+    linkUrl: "",
+    linkQuery: "",
+    linkTitleIds: "",
   });
   const [imageData, setImageData] = useState("");
 
@@ -82,6 +95,16 @@ export default function Home() {
       refresh(saved);
       loadChannels(saved);
     }
+    try {
+      const g = localStorage.getItem("nxnews_github");
+      if (g) {
+        const parsed = JSON.parse(g);
+        setGh((prev) => ({ ...prev, ...parsed }));
+      }
+    } catch {
+      // ignore
+    }
+    setAutoPush(localStorage.getItem("nxnews_autopush") === "1");
   }, []);
 
   useEffect(() => {
@@ -170,9 +193,18 @@ export default function Home() {
         setMsg(`Error: ${j.error || r.status} ${j.detail || ""}`);
       } else {
         setMsg(`Published #${j.id} (${j.size} bytes) → ${j.topicName || ""}`);
-        setForm((f) => ({ ...f, title: "", body: "" }));
+        setForm((f) => ({
+          ...f,
+          title: "",
+          body: "",
+          linkType: "none",
+          linkUrl: "",
+          linkQuery: "",
+          linkTitleIds: "",
+        }));
         setImageData("");
         await refresh();
+        if (autoPush && gh.token.trim()) await pushGithub(true);
       }
     } catch (e) {
       setMsg("Publish failed: " + e);
@@ -232,6 +264,7 @@ export default function Home() {
         setChIcon("");
         setChEditId(null);
         await loadChannels();
+        if (autoPush && gh.token.trim()) await pushGithub(true);
       }
     } catch (e) {
       setChMsg("Ошибка: " + e);
@@ -263,10 +296,58 @@ export default function Home() {
       });
       await loadChannels();
       setChMsg("Канал удалён");
+      if (autoPush && gh.token.trim()) await pushGithub(true);
     } catch {
       // ignore
     }
     setBusy(false);
+  }
+
+  function saveGh() {
+    localStorage.setItem("nxnews_github", JSON.stringify(gh));
+    setGhMsg("Настройки GitHub сохранены в браузере");
+  }
+
+  function setAuto(v) {
+    setAutoPush(v);
+    localStorage.setItem("nxnews_autopush", v ? "1" : "0");
+  }
+
+  async function pushGithub(silent = false) {
+    if (!gh.token.trim()) {
+      setGhMsg("Вставь GitHub token");
+      return false;
+    }
+    setBusy(true);
+    if (!silent) setGhMsg("Отправка на GitHub...");
+    localStorage.setItem("nxnews_github", JSON.stringify(gh));
+    try {
+      const r = await fetch("/api/admin/github/publish", {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          authorization: `Bearer ${pw}`,
+        },
+        body: JSON.stringify(gh),
+      });
+      const j = await r.json();
+      if (!r.ok) {
+        setGhMsg(`Ошибка: ${j.error || r.status} ${j.detail || ""}`);
+        return false;
+      }
+      const n = (j.uploaded || []).length;
+      setGhMsg(
+        n
+          ? `Отправлено файлов: ${n}. Actions обновит Pages через ~1 мин.`
+          : "Нечего обновлять — всё уже в репо."
+      );
+      return true;
+    } catch (e) {
+      setGhMsg("Ошибка: " + e);
+      return false;
+    } finally {
+      setBusy(false);
+    }
   }
 
   const channelName = (id) => {
@@ -311,6 +392,84 @@ export default function Home() {
         )}
         {msg && (
           <div style={{ marginTop: 12, color: "#9ad0a0", fontSize: 14 }}>{msg}</div>
+        )}
+      </div>
+
+      <div style={panel}>
+        <h2 style={{ marginTop: 0 }}>GitHub / Pages</h2>
+        <p style={{ color: "#8aa0c0", fontSize: 13, marginTop: 0 }}>
+          Отправляет articles.json, channels.json и блобы прямо в репозиторий
+          (GitHub API, git не нужен). Нужен fine-grained token с правом
+          Contents: Read and write на этот репозиторий. Токен хранится только в
+          этом браузере.
+        </p>
+        <label style={label}>GitHub token</label>
+        <input
+          style={field}
+          type="password"
+          value={gh.token}
+          onChange={(e) => setGh({ ...gh, token: e.target.value })}
+          placeholder="github_pat_..."
+        />
+        <div style={{ display: "flex", gap: 12 }}>
+          <div style={{ flex: 1 }}>
+            <label style={label}>Owner</label>
+            <input
+              style={field}
+              value={gh.owner}
+              onChange={(e) => setGh({ ...gh, owner: e.target.value })}
+            />
+          </div>
+          <div style={{ flex: 1 }}>
+            <label style={label}>Repo</label>
+            <input
+              style={field}
+              value={gh.repo}
+              onChange={(e) => setGh({ ...gh, repo: e.target.value })}
+            />
+          </div>
+          <div style={{ flex: 1 }}>
+            <label style={label}>Branch</label>
+            <input
+              style={field}
+              value={gh.branch}
+              onChange={(e) => setGh({ ...gh, branch: e.target.value })}
+            />
+          </div>
+        </div>
+        <label
+          style={{
+            ...label,
+            display: "flex",
+            alignItems: "center",
+            gap: 8,
+            cursor: "pointer",
+          }}
+        >
+          <input
+            type="checkbox"
+            checked={autoPush}
+            onChange={(e) => setAuto(e.target.checked)}
+          />
+          Автоматически отправлять после Publish / изменения каналов
+        </label>
+        <button
+          style={btn}
+          onClick={() => {
+            saveGh();
+            pushGithub();
+          }}
+          disabled={busy}
+        >
+          Сохранить и отправить
+        </button>
+        <button style={btnGhost} onClick={saveGh} disabled={busy}>
+          Только сохранить
+        </button>
+        {ghMsg && (
+          <div style={{ marginTop: 12, color: "#9ad0a0", fontSize: 14 }}>
+            {ghMsg}
+          </div>
         )}
       </div>
 
@@ -479,6 +638,58 @@ export default function Home() {
             />
           </div>
         </div>
+
+        <label style={label}>Кнопка «Ещё» в статье</label>
+        <select
+          style={field}
+          value={form.linkType}
+          onChange={(e) => set("linkType", e.target.value)}
+        >
+          <option value="none">Нет</option>
+          <option value="browser">Открыть сайт (браузер)</option>
+          <option value="shop">Открыть страницу в eShop</option>
+          <option value="game">Запустить игру</option>
+        </select>
+
+        {form.linkType === "browser" && (
+          <>
+            <label style={label}>URL (пусто = страница на GitHub Pages)</label>
+            <input
+              style={field}
+              placeholder="https://legpepe.github.io/nxnews/news/…"
+              value={form.linkUrl}
+              onChange={(e) => set("linkUrl", e.target.value)}
+            />
+          </>
+        )}
+
+        {form.linkType === "shop" && (
+          <>
+            <label style={label}>eShop query (например dst_nsuid=…)</label>
+            <input
+              style={field}
+              value={form.linkQuery}
+              onChange={(e) => set("linkQuery", e.target.value)}
+            />
+            <label style={label}>Title IDs (необязательно, через запятую)</label>
+            <input
+              style={field}
+              value={form.linkTitleIds}
+              onChange={(e) => set("linkTitleIds", e.target.value)}
+            />
+          </>
+        )}
+
+        {form.linkType === "game" && (
+          <>
+            <label style={label}>Title IDs (1–5, по 16 hex, через запятую)</label>
+            <input
+              style={field}
+              value={form.linkTitleIds}
+              onChange={(e) => set("linkTitleIds", e.target.value)}
+            />
+          </>
+        )}
 
         <label style={label}>Image (optional, square works best)</label>
         <input style={field} type="file" accept="image/*" onChange={onFile} />
