@@ -55,10 +55,16 @@ for (const a of db.articles || []) {
 
   const buf = fs.readFileSync(blobPath);
   fs.writeFileSync(path.join(outFeedDir, `${id}.msgpack`), buf);
+  for (const lang of ["ru", "en"]) {
+    const langBlob = path.join(srcFeedDir, `${id}.${lang}.msgpack`);
+    if (fs.existsSync(langBlob)) {
+      fs.copyFileSync(langBlob, path.join(outFeedDir, `${id}.${lang}.msgpack`));
+    }
+  }
   const channel = a.channelId ? `\t${a.channelId}` : "";
   lines.push(`${id}\t${buf.length}\t${sha256(buf)}${channel}`);
 
-  for (const name of [`${id}.html`, `${id}.jpg`]) {
+  for (const name of [`${id}.html`, `${id}.jpg`, `${id}.ru.html`, `${id}.en.html`]) {
     const src = path.join(srcNewsDir, name);
     if (fs.existsSync(src)) {
       fs.copyFileSync(src, path.join(outNewsDir, name));
