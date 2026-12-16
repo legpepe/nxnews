@@ -1,5 +1,5 @@
 {
-  "nextId": 48,
+  "nextId": 49,
   "articles": [
     {
       "id": 17,
@@ -144,6 +144,27 @@
       "expireAt": 1797960937,
       "size": 22317,
       "sha256": "2c610601cb53798dfd513bd8c5446b99fe2be3aa2c97d727eab840e9ad5e21b7",
+      "status": "published"
+    },
+    {
+      "id": 48,
+      "title": "NXnews 1.2.0",
+      "body": "Вышло новое обновление NXnews 1.2.0\n\n-Пофиксили баги\n-Изменили Хомбрю\n-Автообновление теперь не ест батарею\n\nСкачать можно на Github",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "nxnews",
+      "topicId": "nxnews",
+      "topicName": "NXNews",
+      "publisher": "NXNews",
+      "description": "Альтернативные Новости NXNews",
+      "more": null,
+      "publishedAt": 1797406588,
+      "expireAt": 1798011388,
+      "size": 21916,
+      "sha256": "97e688cfe89f521913bb38dc6fdf9026737ceec24293041282735fad92320f79",
       "status": "published"
     }
   ]
