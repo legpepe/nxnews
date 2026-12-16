@@ -8,7 +8,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "nxnews",
       "topicId": "nxnews",
@@ -17,9 +18,36 @@
       "description": "Альтернативные Новости NXNews",
       "publishedAt": 1797332121,
       "expireAt": 1797936921,
-      "size": 55932,
-      "sha256": "6904122b9114e0f3b797b5d050ad244bea1643c863e73b0336a4805140f175f4",
-      "status": "published"
+      "size": 55938,
+      "sha256": "151e07930917d305ea5f121667fd3d39d01c90ae80cc4294e7a5b4b6673a1ba7",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "OpenPak",
+          "body": "Вышла достойная замена Nextendo Network.\n\nOpenPak - новый Альтернативный онлайн для прошитого Switch.\n\nКак заверяет автор, поддерживаются любые прошивки от 22.0.0 до 23.6.0\n\nОзнакомиться можно на сайте https://openpak.org",
+          "footer": "NXNews",
+          "topicName": "NXNews",
+          "description": "Альтернативные Новости NXNews",
+          "file": "17.ru.msgpack",
+          "page": "17.ru.html",
+          "size": 55938,
+          "sha256": "151e07930917d305ea5f121667fd3d39d01c90ae80cc4294e7a5b4b6673a1ba7"
+        },
+        "en": {
+          "title": "OpenPak",
+          "body": "A worthy replacement for Nextendo Network has come out.\n\nOpenPak is a new Alternative online for the firmware Switch.\n\nAs the author assures, any firmware from 22.0.0 to 23.6.0 is supported\n\nYou can find it on the website https://openpak.org",
+          "footer": "NXNews",
+          "topicName": "NXNews",
+          "description": "Alternative News NXNews",
+          "file": "17.en.msgpack",
+          "page": "17.en.html",
+          "size": 55801,
+          "sha256": "0b727be254f5aa6d6dba738aa3a44b13bee2d3633a00f73fc78879d45a9386c6"
+        }
+      }
     },
     {
       "id": 18,
@@ -28,7 +56,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "homebrew_ports",
       "topicId": "homebrew_ports",
@@ -37,9 +66,36 @@
       "description": "Порты домашних проектов",
       "publishedAt": 1797332364,
       "expireAt": 1797937164,
-      "size": 190442,
-      "sha256": "805cd5ae8110fed34d419f314ae47b17aeb7914bc5d4c5f660a68a592fc23c4a",
-      "status": "published"
+      "size": 190448,
+      "sha256": "feb5fef688500c078ab11e9d989a144ec9711f9a46fc09d00eb4af4c7333a3a0",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "Donkey Kong Bananza",
+          "body": "Donkey Kong Bananza - порт с Switch 2 вышел на прошитый Switch!\n\nРазгон минимальный.",
+          "footer": "NXNews",
+          "topicName": "Homebrew порты",
+          "description": "Порты домашних проектов",
+          "file": "18.ru.msgpack",
+          "page": "18.ru.html",
+          "size": 190448,
+          "sha256": "feb5fef688500c078ab11e9d989a144ec9711f9a46fc09d00eb4af4c7333a3a0"
+        },
+        "en": {
+          "title": "Donkey Kong Banana",
+          "body": "Donkey Kong Bananza - a port from Switch 2 has been released on the firmware Switch!\n\nOverclocking is minimal.",
+          "footer": "NXNews",
+          "topicName": "Homebrew ports",
+          "description": "Home Project Ports",
+          "file": "18.en.msgpack",
+          "page": "18.en.html",
+          "size": 190404,
+          "sha256": "ca6cba2bf2af94b742026adf88655ba6d68f4fe69cef877b8797c4b3e0ae8310"
+        }
+      }
     },
     {
       "id": 19,
@@ -48,7 +104,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "homebrew_ports",
       "topicId": "homebrew_ports",
@@ -57,9 +114,36 @@
       "description": "Порты домашних проектов",
       "publishedAt": 1797352514,
       "expireAt": 1797957314,
-      "size": 197478,
-      "sha256": "e4ee30224e37ce239ca57da51a3efbac0c835c8a53490922eeb156823757a571",
-      "status": "published"
+      "size": 197484,
+      "sha256": "186e27c302b68a5aba07e115870b11e0fc047db8413c46a83a07aa5ebbbab1c5",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "Mario Kart World - порт на switch",
+          "body": "СРОЧНЫЕ НОВОСТИ ДЛЯ ВЛАДЕЛЬЦЕВ ПРОШИТОЙ NINTENDO SWITCH!\nНевероятный релиз от энтузиастов! Энтузиастам и моддерам удалось совершить невозможное — портировать эксклюзив Mario Kart World\nТеперь окунуться в безумные заезды с открытым миром и обновлённым составом гонщиков можно прямо на вашей консоли  без покупки нового поколения.",
+          "footer": "NXNews",
+          "topicName": "Homebrew порты",
+          "description": "Порты домашних проектов",
+          "file": "19.ru.msgpack",
+          "page": "19.ru.html",
+          "size": 197484,
+          "sha256": "186e27c302b68a5aba07e115870b11e0fc047db8413c46a83a07aa5ebbbab1c5"
+        },
+        "en": {
+          "title": "Mario Kart World - switch port",
+          "body": "URGENT NEWS FOR OWNERS OF A FISHED NINTENDO SWITCH! An incredible release from enthusiasts! Enthusiasts and modders managed to accomplish the impossible - port the exclusive Mario Kart World. Now you can plunge into crazy races with an open world and an updated lineup of racers directly on your console without purchasing a new generation.",
+          "footer": "NXNews",
+          "topicName": "Homebrew ports",
+          "description": "Home Project Ports",
+          "file": "19.en.msgpack",
+          "page": "19.en.html",
+          "size": 197199,
+          "sha256": "49ecf1072dac6afc1c7e36fd9e3f17f33511855ebef57a5001e1465be63880be"
+        }
+      }
     },
     {
       "id": 20,
@@ -68,7 +152,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "homebrew_ports",
       "topicId": "homebrew_ports",
@@ -77,9 +162,36 @@
       "description": "Порты домашних проектов",
       "publishedAt": 1797352608,
       "expireAt": 1797957408,
-      "size": 117950,
-      "sha256": "47c5f043587320ef59cb4c6dacacc37418fc44a92ec686eb6acced1b202c53c3",
-      "status": "published"
+      "size": 117956,
+      "sha256": "4507c094eee045346bd4131770b17d5879b9824416b83abfe30d6c3efb40b6bd",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "LEGO Star Wars III",
+          "body": "LEGO Star Wars III: The Clone Wars портировали на прошитый Nintendo Switch!\nЭнтузиасты выкатили полноценный хоумбрю-порт одной из лучших частей LEGO-серии. Никаких тормозящих эмуляторов — игра запускается нативно в формате NSP.\nОтличный повод вернуться в далёкую-далёкую галактику в портативе.",
+          "footer": "NXNews",
+          "topicName": "Homebrew порты",
+          "description": "Порты домашних проектов",
+          "file": "20.ru.msgpack",
+          "page": "20.ru.html",
+          "size": 117956,
+          "sha256": "4507c094eee045346bd4131770b17d5879b9824416b83abfe30d6c3efb40b6bd"
+        },
+        "en": {
+          "title": "LEGO Star Wars III",
+          "body": "LEGO Star Wars III: The Clone Wars has been ported to a custom Nintendo Switch! Enthusiasts have rolled out a full-fledged homebrew port of one of the best parts of the LEGO series. No slow emulators - the game runs natively in NSP format. A great excuse to return to a galaxy far, far away on a portable device.",
+          "footer": "NXNews",
+          "topicName": "Homebrew ports",
+          "description": "Home Project Ports",
+          "file": "20.en.msgpack",
+          "page": "20.en.html",
+          "size": 117743,
+          "sha256": "31450433d3ef82c50ade0adf8ca1c77dfb02f8a1093fd7f26461e5807b8b73e2"
+        }
+      }
     },
     {
       "id": 21,
@@ -88,7 +200,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "homebrew_ports",
       "topicId": "homebrew_ports",
@@ -97,9 +210,36 @@
       "description": "Порты домашних проектов",
       "publishedAt": 1797354148,
       "expireAt": 1797958948,
-      "size": 203084,
-      "sha256": "6f68004f2a8ce1e3bdd05e7f892352e2b8d53acc68e25a633e9bf3de0f3fe2f1",
-      "status": "published"
+      "size": 203090,
+      "sha256": "f3e459eb023be2044899209b7f5289ac93e30f28db698c4c08c16ede35dd7057",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "Mario Tennis Fever (эксклюзив для Switch 2)",
+          "body": "Я до сих пор в шоке от того, насколько хорошо эта игра работает на оборудовании 2017 года. Я тестировал Mario Tennis Fever (эксклюзив для Switch 2) на своей консоли OG V1 Switch, и она выдает на удивление стабильные 30+ кадров в секунду без необходимости в разгоне, что, честно говоря, застало меня врасплох, учитывая, насколько требовательны к ресурсам новые игры.\n\nЧто касается того, во что можно поиграть прямо сейчас: сюжетный режим, свободная игра, турниры и локальные матчи — все это работает без серьезных сбоев. Об онлайн-игре, разумеется, не может быть и речи, а поскольку профиль совместимости все еще дорабатывается, вы время от времени будете замечать мелкие визуальные недочеты или проблемы с компиляцией шейдеров. Но ничего критичного: основной игровой процесс в теннисе очень отзывчивый, и в него можно играть от начала и до конца.\n\nДля тех, кому интересно, как это вообще возможно на Switch 1 без перегрева SoC: это не эмуляция. Игра создана с помощью Ounce2NX https://github.com/traumzip/Ounce2NX — безумного проекта с открытым исходным кодом от traumzip, который по сути перекомпилирует/переводит шейдеры Switch 2 и заменяет отсутствующие системные вызовы, чтобы игра работала нативно на Horizon OS с использованием реального оборудования Switch. Огромная благодарность traumzip и всем, кто стоит за инструментами, на которые он опирается (deko3d, Ryujinx's shader translator, devkitPro и т. д.), за то, что они творят буквально чёрную магию и поддерживают V1 даже после истечения срока его годности.",
+          "footer": "NXNews",
+          "topicName": "Homebrew порты",
+          "description": "Порты домашних проектов",
+          "file": "21.ru.msgpack",
+          "page": "21.ru.html",
+          "size": 203090,
+          "sha256": "f3e459eb023be2044899209b7f5289ac93e30f28db698c4c08c16ede35dd7057"
+        },
+        "en": {
+          "title": "Mario Tennis Fever (Switch 2 exclusive)",
+          "body": "I'm still shocked at how well this game runs on 2017 hardware. I tested Mario Tennis Fever (a Switch 2 exclusive) on my OG V1 Switch console and it ran at a surprisingly stable 30+ fps without the need for overclocking, which honestly took me by surprise considering how resource-intensive the newer games are.\n\nAs for what you can play right now, Story Mode, Free Play, Tournaments, and Local Matches all work without major glitches. Online play is, of course, out of the question, and since the compatibility profile is still being finalized, you'll occasionally notice minor visual glitches or shader compilation issues. But nothing major: the core tennis gameplay is very responsive and can be played from start to finish.\n\nFor those wondering how this is even possible on Switch 1 without overheating the SoC: this is not emulation. The game is built using Ounce2NX https://github.com/traumzip/Ounce2NX - a crazy open source project from traumzip that essentially recompiles/translates Switch 2 shaders and replaces missing system calls to make the game run natively on Horizon OS using actual Switch hardware. Huge thanks to traumzip and everyone behind the tools it relies on (deko3d, Ryujinx's shader translator, devkitPro, etc.) for working literal black magic and maintaining V1 even after its expiration date.",
+          "footer": "NXNews",
+          "topicName": "Homebrew ports",
+          "description": "Home Project Ports",
+          "file": "21.en.msgpack",
+          "page": "21.en.html",
+          "size": 201769,
+          "sha256": "777900086465bb6c63783febbbaeb2cd7713397d714a3f7e3423234d2f292134"
+        }
+      }
     },
     {
       "id": 25,
@@ -108,7 +248,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "homebrew_ports",
       "topicId": "homebrew_ports",
@@ -121,9 +262,36 @@
       },
       "publishedAt": 1797355418,
       "expireAt": 1797960218,
-      "size": 87250,
-      "sha256": "f16c1e65add4d834b7b6d914304f138290556545200384dd1c4ddc1276d39449",
-      "status": "published"
+      "size": 87256,
+      "sha256": "169027fdf5e1fb9194c53920799a5eef1821ce73cf92f14db86df06b214aeb3e",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "Mewgenics (порт Switch 2)",
+          "body": "Mewgenics - эксклюзив Switch 2 портирован на Nintendo Switch.\n\nРазгон минимальный.\n\nОзнакомиться с игрой можно по кнопке Еще (внизу статьи)",
+          "footer": "NXNews",
+          "topicName": "Homebrew порты",
+          "description": "Порты домашних проектов",
+          "file": "25.ru.msgpack",
+          "page": "25.ru.html",
+          "size": 87256,
+          "sha256": "169027fdf5e1fb9194c53920799a5eef1821ce73cf92f14db86df06b214aeb3e"
+        },
+        "en": {
+          "title": "Mewgenics (Switch 2 port)",
+          "body": "Mewgenics - Switch 2 exclusive ported to Nintendo Switch.\n\nOverclocking is minimal.\n\nYou can get acquainted with the game by clicking the More button (at the bottom of the article)",
+          "footer": "NXNews",
+          "topicName": "Homebrew ports",
+          "description": "Home Project Ports",
+          "file": "25.en.msgpack",
+          "page": "25.en.html",
+          "size": 87178,
+          "sha256": "242a46d3aeac6e4e823370a9924a298323138e5b29c4f7777c55ac2d3be22547"
+        }
+      }
     },
     {
       "id": 46,
@@ -132,7 +300,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "nxnews",
       "topicId": "nxnews",
@@ -142,9 +311,36 @@
       "more": null,
       "publishedAt": 1797356137,
       "expireAt": 1797960937,
-      "size": 22317,
-      "sha256": "2c610601cb53798dfd513bd8c5446b99fe2be3aa2c97d727eab840e9ad5e21b7",
-      "status": "published"
+      "size": 22323,
+      "sha256": "5368a1b883aeb2588dec041fc1954980aff71c98b02f8d82b80a06ed590c3f7e",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "NXNews: как лента попадает в «Новости» без ПК",
+          "body": "NXNews публикует статьи в штатное приложение «Новости» через локальную базу консоли. Файлы статей лежат на GitHub Pages, а NXNews или фоновый модуль скачивает их и отдаёт системе.\nОбновлять NRO при каждой новости не нужно: формат ленты отделён от приложения. Достаточно, чтобы на Pages появился новый .msgpack и обновился feed.txt.",
+          "footer": "NXNews",
+          "topicName": "NXNews",
+          "description": "Альтернативные Новости NXNews",
+          "file": "46.ru.msgpack",
+          "page": "46.ru.html",
+          "size": 22323,
+          "sha256": "5368a1b883aeb2588dec041fc1954980aff71c98b02f8d82b80a06ed590c3f7e"
+        },
+        "en": {
+          "title": "NXNews: how a feed gets into “News” without a PC",
+          "body": "NXNews publishes articles to the native News application through the local console database. The article files are located on GitHub Pages, and NXNews or the background module downloads them and gives them to the system. There is no need to update NRO with each news: the feed format is separate from the application. It is enough for a new .msgpack to appear on Pages and feed.txt to be updated.",
+          "footer": "NXNews",
+          "topicName": "NXNews",
+          "description": "Alternative News NXNews",
+          "file": "46.en.msgpack",
+          "page": "46.en.html",
+          "size": 22107,
+          "sha256": "ad528039d69ab71ebec8512243049797bbb247892574b0a11372b3537887cace"
+        }
+      }
     },
     {
       "id": 48,
@@ -153,7 +349,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "nxnews",
       "topicId": "nxnews",
@@ -163,9 +360,36 @@
       "more": null,
       "publishedAt": 1797406588,
       "expireAt": 1798011388,
-      "size": 21916,
-      "sha256": "97e688cfe89f521913bb38dc6fdf9026737ceec24293041282735fad92320f79",
-      "status": "published"
+      "size": 21922,
+      "sha256": "b53e1d9ce29fd7f15592e34e9f5aa0a3d414fbf23f0110babb18885da2d3382a",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "NXnews 1.2.0",
+          "body": "Вышло новое обновление NXnews 1.2.0\n\n-Пофиксили баги\n-Изменили Хомбрю\n-Автообновление теперь не ест батарею\n\nСкачать можно на Github",
+          "footer": "NXNews",
+          "topicName": "NXNews",
+          "description": "Альтернативные Новости NXNews",
+          "file": "48.ru.msgpack",
+          "page": "48.ru.html",
+          "size": 21922,
+          "sha256": "b53e1d9ce29fd7f15592e34e9f5aa0a3d414fbf23f0110babb18885da2d3382a"
+        },
+        "en": {
+          "title": "NXnews 1.2.0",
+          "body": "New update NXnews 1.2.0 has been released\n\n-Fixed bugs -Changed Homebrew -Auto-update no longer eats up the battery\n\nYou can download it on Github",
+          "footer": "NXNews",
+          "topicName": "NXNews",
+          "description": "Alternative News NXNews",
+          "file": "48.en.msgpack",
+          "page": "48.en.html",
+          "size": 21815,
+          "sha256": "f4b1334350c13012e063f1881e8895b866c2d8589953e039a8e15110c209f845"
+        }
+      }
     },
     {
       "id": 49,
@@ -174,7 +398,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "homebrew_ports",
       "topicId": "homebrew_ports",
@@ -184,9 +409,36 @@
       "more": null,
       "publishedAt": 1797407624,
       "expireAt": 1798617224,
-      "size": 137113,
-      "sha256": "5617d2e2e42568fe96b94b8954788e1cbb8ed14c79aa0dc28d07211611f54d3f",
-      "status": "published"
+      "size": 137119,
+      "sha256": "fd5d541b3a5073567008ad8241dd38acf95093ab9fa0b3bc06dc1d189cd2f563",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "body": "The Legend of Zelda: Ocarina of Time - порт с Switch 2 вышел на Switch 1\n\nПока только Бета версия: баги, вылеты.\n\nО разгоне ничего не известно",
+          "footer": "NXNews",
+          "topicName": "Homebrew порты",
+          "description": "Порты домашних проектов",
+          "file": "49.ru.msgpack",
+          "page": "49.ru.html",
+          "size": 137119,
+          "sha256": "fd5d541b3a5073567008ad8241dd38acf95093ab9fa0b3bc06dc1d189cd2f563"
+        },
+        "en": {
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "body": "The Legend of Zelda: Ocarina of Time - port from Switch 2 released on Switch 1\n\nSo far only Beta version: bugs, crashes.\n\nNothing is known about acceleration",
+          "footer": "NXNews",
+          "topicName": "Homebrew ports",
+          "description": "Home Project Ports",
+          "file": "49.en.msgpack",
+          "page": "49.en.html",
+          "size": 137036,
+          "sha256": "45dab2c8239c8d3c604351bfb0766c62203d19be14b68b8323f97911a3e944e3"
+        }
+      }
     },
     {
       "id": 50,
@@ -195,7 +447,8 @@
       "footer": "NXNews",
       "language": "ru-RU",
       "supportedLanguages": [
-        "ru-RU"
+        "ru-RU",
+        "en-US"
       ],
       "channelId": "photorezistor",
       "topicId": "photorezistor",
@@ -205,9 +458,36 @@
       "more": null,
       "publishedAt": 1797408951,
       "expireAt": 1798013751,
-      "size": 117548,
-      "sha256": "2a2042e975f6358c1b39d12265c919a1ac732dcb6d7312d9185dbf46e5859a6a",
-      "status": "published"
+      "size": 117554,
+      "sha256": "30d55b76cf05dd96d4cbf87864c856c5efa2e24dc763cd2dbde06beef70a1d42",
+      "status": "published",
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "Еженедельный вторник обновлений!",
+          "body": "Nextendo закрыт (https://www.rom-game.fr/news/7710-nextendo-arret-nintendo.html)\n• 10 декабря отключены все серверы альтернативного онлайн-сервиса для Switch и эмуляторов. По словам разработчика, причиной стали претензии Nintendo.\n\nCemu-nx 1.3.4–1.3.5 (https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.5)\n• На Switch 2 добавлены GameShare и CPU Boost. Появилась поддержка микрофона консоли.\n• Новый лаунчер, установка игры вместе с обновлением и DLC из одной папки. Исправлена работа Splatoon через 90DNS и сетевых папок SMB.\n\nNetherSX2_nx 1.4.2 (https://github.com/NaGaa95/NetherSX2_nx/releases/tag/1.4.2)\n• Новый лаунчер, снижено энергопотребление в простое. Поддержка файлов свыше 2 ГБ через SMB и автоматическое переподключение.\n\nVita3K-nx 1.4.3–1.5.1 (https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.1)\n• Добавлены Deko3D / Drako3D, разрешение до 5x (8x на Switch 2).\n• На Switch 2 появились GameShare и CPU Boost. Ускорены загрузка игр и компиляция шейдеров, исправлены FSR, звук и сохранения.\n• Добавлены патчи 60 FPS для трилогий Jak и Ratchet & Clank, а также NFS: Most Wanted.",
+          "footer": "NXNews",
+          "topicName": "photorezistor",
+          "description": "Photorezistor - канал разработчика NXnews",
+          "file": "50.ru.msgpack",
+          "page": "50.ru.html",
+          "size": 117554,
+          "sha256": "30d55b76cf05dd96d4cbf87864c856c5efa2e24dc763cd2dbde06beef70a1d42"
+        },
+        "en": {
+          "title": "Weekly Update Tuesday!",
+          "body": "Nextendo is closed (https://www.rom-game.fr/news/7710-nextendo-arret-nintendo.html) • On December 10, all servers of the alternative online service for Switch and emulators were shut down. According to the developer, the reason was Nintendo's claims.\n\nCemu-nx 1.3.4–1.3.5 (https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.5) • Added GameShare and CPU Boost on Switch 2. Added console microphone support. • New launcher, installing the game along with the update and DLC from one folder. Fixed Splatoon working through 90DNS and SMB network folders.\n\nNetherSX2_nx 1.4.2 (https://github.com/NaGaa95/NetherSX2_nx/releases/tag/1.4.2) • New launcher, reduced power consumption when idle. Supports files over 2 GB via SMB and automatic reconnection.\n\nVita3K-nx 1.4.3–1.5.1 (https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.1) • Added Deko3D / Drako3D, resolution up to 5x (8x on Switch 2). • GameShare and CPU Boost appeared on Switch 2. Game loading and shader compilation have been accelerated, FSR, sound and saves have been fixed. • Added 60 FPS patches for the Jak and Ratchet & Clank trilogies, as well as NFS: Most Wanted.",
+          "footer": "NXNews",
+          "topicName": "photoresistor",
+          "description": "Photorezistor - NXnews developer channel",
+          "file": "50.en.msgpack",
+          "page": "50.en.html",
+          "size": 117049,
+          "sha256": "3253651e7ea93b8668bb96cdc237e95ce0cc422228233d4d4f3c20b083927bf5"
+        }
+      }
     }
   ]
 }
