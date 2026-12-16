@@ -55,6 +55,7 @@ export async function POST(req) {
   const sourceFiles = [
     "lib/msgpack.js",
     "lib/reader.js",
+    "lib/translate.js",
     "app/api/admin/articles/route.js",
     "app/api/admin/github/publish/route.js",
     "app/page.jsx",
@@ -74,16 +75,20 @@ export async function POST(req) {
         .filter(Boolean)
     );
     for (const id of ids) {
-      addFile(
-        `web/public/feed/${id}.msgpack`,
-        path.join(feedDir, `${id}.msgpack`),
-        `NXNews: article #${id}`
-      );
-      addFile(
-        `web/public/news/${id}.html`,
-        path.join(WEB_DIR, "public", "news", `${id}.html`),
-        `NXNews: reader page #${id}`
-      );
+      const langs = ["", "ru", "en"];
+      for (const lang of langs) {
+        const suffix = lang ? `.${lang}` : "";
+        addFile(
+          `web/public/feed/${id}${suffix}.msgpack`,
+          path.join(feedDir, `${id}${suffix}.msgpack`),
+          `NXNews: article #${id}${suffix}`
+        );
+        addFile(
+          `web/public/news/${id}${suffix}.html`,
+          path.join(WEB_DIR, "public", "news", `${id}${suffix}.html`),
+          `NXNews: reader page #${id}${suffix}`
+        );
+      }
       addFile(
         `web/public/news/${id}.jpg`,
         path.join(WEB_DIR, "public", "news", `${id}.jpg`),
