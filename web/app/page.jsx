@@ -79,6 +79,7 @@ export default function Home() {
     footer: "",
     publisher: "NXNews",
     language: "ru-RU",
+    autoTranslate: true,
     lifetimeDays: 7,
     linkType: "none",
     linkUrl: "",
@@ -192,7 +193,15 @@ export default function Home() {
       if (!r.ok) {
         setMsg(`Error: ${j.error || r.status} ${j.detail || ""}`);
       } else {
-        setMsg(`Published #${j.id} (${j.size} bytes) → ${j.topicName || ""}`);
+        const langs = Object.keys(j.translations || {}).join("/");
+        const warn = j.translationError
+          ? ` · перевод не удался: ${j.translationError}`
+          : "";
+        setMsg(
+          `Published #${j.id} (${j.size} bytes) → ${j.topicName || ""}${
+            langs ? ` [${langs}]` : ""
+          }${warn}`
+        );
         setForm((f) => ({
           ...f,
           title: "",
@@ -620,12 +629,31 @@ export default function Home() {
 
         <div style={{ display: "flex", gap: 12 }}>
           <div style={{ flex: 1 }}>
-            <label style={label}>Language</label>
-            <input
+            <label style={label}>Language (source)</label>
+            <select
               style={field}
               value={form.language}
               onChange={(e) => set("language", e.target.value)}
-            />
+            >
+              <option value="ru-RU">Русский (ru-RU)</option>
+              <option value="en-US">English (en-US)</option>
+            </select>
+            <label
+              style={{
+                display: "flex",
+                gap: 8,
+                alignItems: "center",
+                marginTop: 8,
+                fontSize: 14,
+              }}
+            >
+              <input
+                type="checkbox"
+                checked={form.autoTranslate !== false}
+                onChange={(e) => set("autoTranslate", e.target.checked)}
+              />
+              Автоперевод RU↔EN (консоль возьмёт свой язык)
+            </label>
           </div>
           <div style={{ flex: 1 }}>
             <label style={label}>Lifetime (days)</label>
