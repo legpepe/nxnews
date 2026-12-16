@@ -7,6 +7,7 @@ import { buildArticlePayload } from "@/lib/msgpack";
 import { checkAuth, unauthorized } from "@/lib/auth";
 import { loadChannels, iconBufferFromDataUrl } from "@/lib/channels";
 import { saveReaderPage } from "@/lib/reader";
+import { LANGS, langKey, otherLang, translateText } from "@/lib/translate";
 
 export const dynamic = "force-dynamic";
 
@@ -110,10 +111,10 @@ export async function POST(req) {
   const now = Math.floor(Date.now() / 1000);
   const lifetimeDays = clampInt(body.lifetimeDays, 1, 3650, 7);
 
-  const language = str(body.language, "en-US");
-  const supportedLanguages = Array.isArray(body.supportedLanguages)
-    ? body.supportedLanguages.map((x) => String(x)).filter(Boolean)
-    : [language];
+  const sourceLang = langKey(body.language);
+  const autoTranslate = body.autoTranslate !== false;
+  const publisher = str(body.publisher, "NXNews");
+  const footer = str(body.footer, publisher);
 
   const channels = loadChannels();
   const channel =
@@ -141,57 +142,133 @@ export async function POST(req) {
     }
     const { icon, card, hero } = await makeImages(input);
 
-    saveReaderPage({
-      dir: process.cwd(),
-      id,
-      title,
-      publisher: str(body.publisher, "NXNews"),
-      body: bodyText,
-      footer: str(body.footer, str(body.publisher, "NXNews")),
-      hero,
-      publishedAt: now,
-    });
+    const variants = {
+      [sourceLang]: {
+        title,
+        body: bodyText,
+        footer,
+        topicName,
+        topicDescription,
+      },
+    };
 
-    const payload = buildArticlePayload({
-      newsId: id,
-      publishedAt: now,
-      expireAt: now + lifetimeDays * 86400,
-      language,
-      supportedLanguages,
-      title,
-      body: bodyText,
-      footer: str(body.footer, str(body.publisher, "NXNews")),
-      topicId,
-      topicName,
-      publisher: str(body.publisher, "NXNews"),
-      description: topicDescription,
-      icon: topicIcon || icon,
-      card,
-      hero,
-      more,
-    });
+    let translationError = null;
+    const targetLang = otherLang(sourceLang);
+    if (autoTranslate) {
+      try {
+        const tr = async (s) =>
+          (await translateText(s, sourceLang, targetLang)) || s;
+        variants[targetLang] = {
+          title: await tr(title),
+          body: await tr(bodyText),
+          footer: await tr(footer),
+          topicName: await tr(topicName),
+          topicDescription: await tr(topicDescription),
+        };
+      } catch (err) {
+        translationError = String(err && err.message ? err.message : err);
+      }
+    }
 
-    const buf = Buffer.from(payload);
-    const file = path.join(feedDir(), `${id}.msgpack`);
-    fs.writeFileSync(file, buf);
+    const langs = Object.keys(variants);
+    const supportedLanguages = langs.map((l) => LANGS[l]);
+    const translations = {};
+    let defaultBuf = null;
+
+    for (const lang of langs) {
+      const v = variants[lang];
+      let articleMore = more;
+      if (more && more.type === "browser" && !str(body.linkUrl)) {
+        articleMore = {
+          ...more,
+          url: `https://legpepe.github.io/nxnews/news/${id}.${lang}.html`,
+        };
+      }
+      const payload = buildArticlePayload({
+        newsId: id,
+        publishedAt: now,
+        expireAt: now + lifetimeDays * 86400,
+        language: LANGS[lang],
+        supportedLanguages,
+        title: v.title,
+        body: v.body,
+        footer: v.footer,
+        topicId,
+        topicName: v.topicName,
+        publisher,
+        description: v.topicDescription,
+        icon: topicIcon || icon,
+        card,
+        hero,
+        more: articleMore,
+      });
+
+      const buf = Buffer.from(payload);
+      const fileName = `${id}.${lang}.msgpack`;
+      fs.writeFileSync(path.join(feedDir(), fileName), buf);
+      if (lang === sourceLang) {
+        defaultBuf = buf;
+        fs.writeFileSync(path.join(feedDir(), `${id}.msgpack`), buf);
+        saveReaderPage({
+          dir: process.cwd(),
+          id,
+          title: v.title,
+          publisher,
+          body: v.body,
+          footer: v.footer,
+          hero,
+          publishedAt: now,
+          lang,
+          fileName: `${id}.html`,
+        });
+      }
+      saveReaderPage({
+        dir: process.cwd(),
+        id,
+        title: v.title,
+        publisher,
+        body: v.body,
+        footer: v.footer,
+        hero,
+        publishedAt: now,
+        lang,
+        fileName: `${id}.${lang}.html`,
+      });
+
+      translations[lang] = {
+        title: v.title,
+        body: v.body,
+        footer: v.footer,
+        topicName: v.topicName,
+        description: v.topicDescription,
+        file: fileName,
+        page: `${id}.${lang}.html`,
+        size: buf.length,
+        sha256: crypto.createHash("sha256").update(buf).digest("hex"),
+      };
+    }
 
     const record = {
       id,
       title,
       body: bodyText,
-      footer: str(body.footer, str(body.publisher, "NXNews")),
-      language,
+      footer,
+      language: LANGS[sourceLang],
       supportedLanguages,
+      sourceLanguage: sourceLang,
+      autoTranslate,
+      translationError,
+      translations,
       channelId: channel ? channel.id : null,
       topicId,
       topicName,
-      publisher: str(body.publisher, "NXNews"),
+      publisher,
       description: topicDescription,
       more: more || null,
       publishedAt: now,
       expireAt: now + lifetimeDays * 86400,
-      size: buf.length,
-      sha256: crypto.createHash("sha256").update(buf).digest("hex"),
+      size: defaultBuf.length,
+      sha256: crypto.createHash("sha256").update(defaultBuf).digest("hex"),
       status: "published",
     };
 
