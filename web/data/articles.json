@@ -1,5 +1,5 @@
 {
-  "nextId": 49,
+  "nextId": 50,
   "articles": [
     {
       "id": 17,
@@ -165,6 +165,27 @@
       "expireAt": 1798011388,
       "size": 21916,
       "sha256": "97e688cfe89f521913bb38dc6fdf9026737ceec24293041282735fad92320f79",
+      "status": "published"
+    },
+    {
+      "id": 49,
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "body": "The Legend of Zelda: Ocarina of Time - порт с Switch 2 вышел на Switch 1\n\nПока только Бета версия: баги, вылеты.\n\nО разгоне ничего не известно",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "more": null,
+      "publishedAt": 1797407624,
+      "expireAt": 1798617224,
+      "size": 137113,
+      "sha256": "5617d2e2e42568fe96b94b8954788e1cbb8ed14c79aa0dc28d07211611f54d3f",
       "status": "published"
     }
   ]
