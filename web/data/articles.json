@@ -1,5 +1,5 @@
 {
-  "nextId": 51,
+  "nextId": 52,
   "articles": [
     {
       "id": 17,
@@ -488,6 +488,46 @@
           "sha256": "3253651e7ea93b8668bb96cdc237e95ce0cc422228233d4d4f3c20b083927bf5"
         }
       }
+    },
+    {
+      "id": 51,
+      "title": "Pro Evolution Soccer 2013",
+      "body": "Pro Evolution Soccer 2013 - вышла на Nintendo Switch\n\nСкачать: t.me/c/2225640481/23006",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": "fetch failed",
+      "translations": {
+        "ru": {
+          "title": "Pro Evolution Soccer 2013",
+          "body": "Pro Evolution Soccer 2013 - вышла на Nintendo Switch\n\nСкачать: t.me/c/2225640481/23006",
+          "footer": "NXNews",
+          "topicName": "Новые игры",
+          "description": "Анонсы и релизы новых игр",
+          "file": "51.ru.msgpack",
+          "page": "51.ru.html",
+          "size": 167159,
+          "sha256": "615ddc3e106cd4bbc244efad0f089d7baf862d144684fd3cae18ea8a0253b446"
+        }
+      },
+      "channelId": "new_games",
+      "topicId": "new_games",
+      "topicName": "Новые игры",
+      "publisher": "NXNews",
+      "description": "Анонсы и релизы новых игр",
+      "more": {
+        "type": "browser",
+        "url": "https://t.me/c/2225640481/23006"
+      },
+      "publishedAt": 1797439277,
+      "expireAt": 1798044077,
+      "size": 167159,
+      "sha256": "615ddc3e106cd4bbc244efad0f089d7baf862d144684fd3cae18ea8a0253b446",
+      "status": "published"
     }
   ]
 }
