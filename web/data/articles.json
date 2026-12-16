@@ -1,5 +1,5 @@
 {
-  "nextId": 50,
+  "nextId": 51,
   "articles": [
     {
       "id": 17,
@@ -186,6 +186,27 @@
       "expireAt": 1798617224,
       "size": 137113,
       "sha256": "5617d2e2e42568fe96b94b8954788e1cbb8ed14c79aa0dc28d07211611f54d3f",
+      "status": "published"
+    },
+    {
+      "id": 50,
+      "title": "Еженедельный вторник обновлений!",
+      "body": "Nextendo закрыт (https://www.rom-game.fr/news/7710-nextendo-arret-nintendo.html)\n• 10 декабря отключены все серверы альтернативного онлайн-сервиса для Switch и эмуляторов. По словам разработчика, причиной стали претензии Nintendo.\n\nCemu-nx 1.3.4–1.3.5 (https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.5)\n• На Switch 2 добавлены GameShare и CPU Boost. Появилась поддержка микрофона консоли.\n• Новый лаунчер, установка игры вместе с обновлением и DLC из одной папки. Исправлена работа Splatoon через 90DNS и сетевых папок SMB.\n\nNetherSX2_nx 1.4.2 (https://github.com/NaGaa95/NetherSX2_nx/releases/tag/1.4.2)\n• Новый лаунчер, снижено энергопотребление в простое. Поддержка файлов свыше 2 ГБ через SMB и автоматическое переподключение.\n\nVita3K-nx 1.4.3–1.5.1 (https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.1)\n• Добавлены Deko3D / Drako3D, разрешение до 5x (8x на Switch 2).\n• На Switch 2 появились GameShare и CPU Boost. Ускорены загрузка игр и компиляция шейдеров, исправлены FSR, звук и сохранения.\n• Добавлены патчи 60 FPS для трилогий Jak и Ratchet & Clank, а также NFS: Most Wanted.",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "photorezistor",
+      "topicId": "photorezistor",
+      "topicName": "photorezistor",
+      "publisher": "NXNews",
+      "description": "Photorezistor - канал разработчика NXnews",
+      "more": null,
+      "publishedAt": 1797408951,
+      "expireAt": 1798013751,
+      "size": 117548,
+      "sha256": "2a2042e975f6358c1b39d12265c919a1ac732dcb6d7312d9185dbf46e5859a6a",
       "status": "published"
     }
   ]
