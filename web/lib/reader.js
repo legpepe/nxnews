@@ -23,12 +23,13 @@ export function renderNewsPage({
   footer,
   hero,
   publishedAt,
+  lang = "ru",
 }) {
   const date = publishedAt
     ? new Date(publishedAt * 1000).toISOString().slice(0, 10)
     : "";
   return `<!doctype html>
-<html lang="ru">
+<html lang="${esc(lang)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -65,6 +66,8 @@ export function saveReaderPage({
   footer,
   hero,
   publishedAt,
+  lang = "ru",
+  fileName = "",
 }) {
   const newsDir = path.join(dir, "public", "news");
   fs.mkdirSync(newsDir, { recursive: true });
@@ -76,7 +79,15 @@ export function saveReaderPage({
   }
 
   fs.writeFileSync(
-    path.join(newsDir, `${id}.html`),
-    renderNewsPage({ title, publisher, body, footer, hero: heroName, publishedAt })
+    path.join(newsDir, fileName || `${id}.html`),
+    renderNewsPage({
+      title,
+      publisher,
+      body,
+      footer,
+      hero: heroName,
+      publishedAt,
+      lang,
+    })
   );
 }
