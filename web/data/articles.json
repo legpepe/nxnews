@@ -1,5 +1,5 @@
 {
-  "nextId": 47,
+  "nextId": 48,
   "articles": [
     {
       "id": 17,
@@ -144,6 +144,27 @@
       "expireAt": 1797960937,
       "size": 22317,
       "sha256": "2c610601cb53798dfd513bd8c5446b99fe2be3aa2c97d727eab840e9ad5e21b7",
+      "status": "published"
+    },
+    {
+      "id": 47,
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "body": "ЭТО НЕВЕРОЯТНО!\n\nЭнтузиасты и вайбкодеры портировали The Legend of Zelda: Ocarina of Time на прошитый Nintendo Switch.\n\nО разгоне и тестах еще ничего не известно",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU"
+      ],
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "more": null,
+      "publishedAt": 1797399434,
+      "expireAt": 1798004234,
+      "size": 137155,
+      "sha256": "0a122141c9d8641dbae680fa6baff09751a43b5c3823f45786e62a0c67dab934",
       "status": "published"
     }
   ]
