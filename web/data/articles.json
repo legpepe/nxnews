@@ -1,5 +1,5 @@
 {
-  "nextId": 52,
+  "nextId": 53,
   "articles": [
     {
       "id": 17,
@@ -527,6 +527,55 @@
       "expireAt": 1798044077,
       "size": 167159,
       "sha256": "615ddc3e106cd4bbc244efad0f089d7baf862d144684fd3cae18ea8a0253b446",
+      "status": "published"
+    },
+    {
+      "id": 52,
+      "title": "🛠 Фикс Donkey Kong Bananza",
+      "body": "🛠 Фикс Donkey Kong Bananza от Kvink⁴² (Алексей)\n\nТоварищ @kvinkxerli выпустил собственный фикс для Donkey Kong Bananza, направленный на улучшение производительности и исправление различных багов.\n\nhttps://drive.google.com/file/d/1QLQdwqarmp6XVnmZIhn0Bcnp56DlYSRS/view?usp=sharing\n\nАвтор планирует продолжать работу над оптимизацией игры. Поэтому большая просьба писать фидбек как автору так и в нашу группу: https://t.me/+44Kw4wu0o1g5MThi\n\n❗️ Если после выхода из испытаний возникают лаги, рекомендуется перезапустить игру или снизить разрешение.\n\nСпасибо за проделанную работу и общий вклад!",
+      "footer": "NXNews",
+      "language": "ru-RU",
+      "supportedLanguages": [
+        "ru-RU",
+        "en-US"
+      ],
+      "sourceLanguage": "ru",
+      "autoTranslate": true,
+      "translationError": null,
+      "translations": {
+        "ru": {
+          "title": "🛠 Фикс Donkey Kong Bananza",
+          "body": "🛠 Фикс Donkey Kong Bananza от Kvink⁴² (Алексей)\n\nТоварищ @kvinkxerli выпустил собственный фикс для Donkey Kong Bananza, направленный на улучшение производительности и исправление различных багов.\n\nhttps://drive.google.com/file/d/1QLQdwqarmp6XVnmZIhn0Bcnp56DlYSRS/view?usp=sharing\n\nАвтор планирует продолжать работу над оптимизацией игры. Поэтому большая просьба писать фидбек как автору так и в нашу группу: https://t.me/+44Kw4wu0o1g5MThi\n\n❗️ Если после выхода из испытаний возникают лаги, рекомендуется перезапустить игру или снизить разрешение.\n\nСпасибо за проделанную работу и общий вклад!",
+          "footer": "NXNews",
+          "topicName": "Homebrew порты",
+          "description": "Порты домашних проектов",
+          "file": "52.ru.msgpack",
+          "page": "52.ru.html",
+          "size": 93710,
+          "sha256": "15c59b4197260278f2a336d93ea3243047f6d47a402474002f8c8434b5beaf4b"
+        },
+        "en": {
+          "title": "🛠 Fix Donkey Kong Bananza",
+          "body": "🛠 Donkey Kong Bananza fix by Kvink⁴² (Alexey)\n\nComrade @kvinkxerli has released his own fix for Donkey Kong Bananza, aimed at improving performance and fixing various bugs.\n\nhttps://drive.google.com/file/d/1QLQdwqarmp6XVnmZIhn0Bcnp56DlYSRS/view?usp=sharing\n\nThe author plans to continue working on optimizing the game. Therefore, we kindly ask you to write feedback both to the author and to our group: https://t.me/+44Kw4wu0o1g5MThi\n\n❗️ If lags occur after exiting the tests, it is recommended to restart the game or lower the resolution.\n\nThank you for your work and overall contribution!",
+          "footer": "NXNews",
+          "topicName": "Homebrew ports",
+          "description": "Home Project Ports",
+          "file": "52.en.msgpack",
+          "page": "52.en.html",
+          "size": 93325,
+          "sha256": "0d2f8fa5a41283dd076bd39e1b3f6d88d08c744cd97b3aee10d4736916d838ac"
+        }
+      },
+      "channelId": "homebrew_ports",
+      "topicId": "homebrew_ports",
+      "topicName": "Homebrew порты",
+      "publisher": "NXNews",
+      "description": "Порты домашних проектов",
+      "more": null,
+      "publishedAt": 1797594704,
+      "expireAt": 1798199504,
+      "size": 93710,
+      "sha256": "15c59b4197260278f2a336d93ea3243047f6d47a402474002f8c8434b5beaf4b",
       "status": "published"
     }
   ]
